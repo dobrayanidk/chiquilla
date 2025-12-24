@@ -1,0 +1,105 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #ffb3ba, #ffccd5);
+    margin: 0;
+    padding: 20px;
+    color: #4a4a4a;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    position: relative;
+}
+
+.container::before {
+    content: '❤️';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 50px;
+    background: white;
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #ff6b9e;
+    text-align: center;
+    border-bottom: 2px solid #ffb3ba;
+    padding-bottom: 15px;
+    font-size: 2.2em;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.section {
+    margin-bottom: 30px;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #ff6b9e;
+    border-bottom: 1px solid #ffccd5;
+    padding-bottom: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ffccd5;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    background-color: rgba(255, 179, 186, 0.1);
+    transform: translateX(10px);
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+.section:last-child {
+    background-color: rgba(255, 179, 186, 0.2);
+}
+.hidden-message {
+      margin-top: 20px;
+      cursor: pointer;
+      background: #b03060;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      display: inline-block;
+    }
+    .dedicatoria {
+      font-size: 2em;
+      font-family: 'Playfair Display', serif;
+      color: #b03060;
+      margin-top: 60px;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  
